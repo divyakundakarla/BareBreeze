@@ -1,0 +1,401 @@
+[
+ {
+  "id": "p001",
+  "name": "DryStep Pro",
+  "brand": "Bare Breeze",
+  "price": 1999,
+  "type": "Shoe",
+  "sweat": "High",
+  "category": "Runner",
+  "rating": 4.5,
+  "reviews": 234,
+  "badge": "hot",
+  "tags": [
+   "Sweat Control",
+   "Anti-odor",
+   "Mesh"
+  ],
+  "img": "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&q=80",
+  "stock": 50
+ },
+ {
+  "id": "p002",
+  "name": "AirFlex Elite",
+  "brand": "Bare Breeze",
+  "price": 2299,
+  "type": "Shoe",
+  "sweat": "Medium",
+  "category": "Casual",
+  "rating": 4.3,
+  "reviews": 187,
+  "badge": "new",
+  "tags": [
+   "Lightweight",
+   "Casual",
+   "Flex"
+  ],
+  "img": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=800&q=80",
+  "stock": 35
+ },
+ {
+  "id": "p003",
+  "name": "Comfort Lite",
+  "brand": "Bare Breeze",
+  "price": 1799,
+  "type": "Shoe",
+  "sweat": "Low",
+  "category": "Casual",
+  "rating": 4.7,
+  "reviews": 412,
+  "badge": "sale",
+  "tags": [
+   "Memory Foam",
+   "Comfort",
+   "Daily"
+  ],
+  "img": "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=800&q=80",
+  "stock": 80
+ },
+ {
+  "id": "p004",
+  "name": "Breeze Runner X",
+  "brand": "Bare Breeze",
+  "price": 2499,
+  "type": "Shoe",
+  "sweat": "High",
+  "category": "Runner",
+  "rating": 4.6,
+  "reviews": 299,
+  "badge": "hot",
+  "tags": [
+   "Running",
+   "High-Grip",
+   "Ventilated"
+  ],
+  "img": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80",
+  "stock": 40
+ },
+ {
+  "id": "p005",
+  "name": "CoolStep Mesh",
+  "brand": "Bare Breeze",
+  "price": 2199,
+  "type": "Shoe",
+  "sweat": "Medium",
+  "category": "Sport",
+  "rating": 4.4,
+  "reviews": 156,
+  "badge": "new",
+  "tags": [
+   "Sport",
+   "Breathable",
+   "Anti-slip"
+  ],
+  "img": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80",
+  "stock": 25
+ },
+ {
+  "id": "p006",
+  "name": "Urban Glide",
+  "brand": "Bare Breeze",
+  "price": 1999,
+  "type": "Shoe",
+  "sweat": "Low",
+  "category": "Casual",
+  "rating": 4.2,
+  "reviews": 98,
+  "badge": null,
+  "tags": [
+   "Urban",
+   "Stylish",
+   "Lightweight"
+  ],
+  "img": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80",
+  "stock": 60
+ },
+ {
+  "id": "p007",
+  "name": "SkyWalk Pro",
+  "brand": "Bare Breeze",
+  "price": 3299,
+  "type": "Shoe",
+  "sweat": "Medium",
+  "category": "Formal",
+  "rating": 4.8,
+  "reviews": 67,
+  "badge": "new",
+  "tags": [
+   "Formal",
+   "Premium",
+   "Leather"
+  ],
+  "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+  "stock": 20
+ },
+ {
+  "id": "p008",
+  "name": "TurboSprint",
+  "brand": "Bare Breeze",
+  "price": 2799,
+  "type": "Shoe",
+  "sweat": "High",
+  "category": "Sport",
+  "rating": 4.5,
+  "reviews": 189,
+  "badge": "hot",
+  "tags": [
+   "Sprint",
+   "Carbon",
+   "Grip"
+  ],
+  "img": "https://images.unsplash.com/photo-1574791250776-c547c94d46fb?w=800&q=80",
+  "stock": 30
+ },
+ {
+  "id": "p009",
+  "name": "Breeze Walk Sandal",
+  "brand": "Bare Breeze",
+  "price": 899,
+  "type": "Sandal",
+  "sweat": "Low",
+  "category": "Casual",
+  "rating": 4.4,
+  "reviews": 321,
+  "badge": "new",
+  "tags": [
+   "Open-toe",
+   "Cushioned",
+   "Daily"
+  ],
+  "img": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+  "stock": 70
+ },
+ {
+  "id": "p010",
+  "name": "Shore Stride",
+  "brand": "Bare Breeze",
+  "price": 1099,
+  "type": "Sandal",
+  "sweat": "Medium",
+  "category": "Beach",
+  "rating": 4.6,
+  "reviews": 278,
+  "badge": "hot",
+  "tags": [
+   "Water-Resistant",
+   "Beach",
+   "Grip-Sole"
+  ],
+  "img": "https://images.unsplash.com/photo-1561861422-a549073e547a?w=800&q=80",
+  "stock": 55
+ },
+ {
+  "id": "p011",
+  "name": "ActiveStep Sport Sandal",
+  "brand": "Bare Breeze",
+  "price": 1299,
+  "type": "Sandal",
+  "sweat": "High",
+  "category": "Sport",
+  "rating": 4.3,
+  "reviews": 142,
+  "badge": null,
+  "tags": [
+   "Sport",
+   "Ankle-Strap",
+   "Anti-slip"
+  ],
+  "img": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=80",
+  "stock": 38
+ },
+ {
+  "id": "p012",
+  "name": "ClassicLeather Sandal",
+  "brand": "Bare Breeze",
+  "price": 1599,
+  "type": "Sandal",
+  "sweat": "Low",
+  "category": "Formal",
+  "rating": 4.7,
+  "reviews": 89,
+  "badge": "sale",
+  "tags": [
+   "Leather",
+   "Formal",
+   "Premium"
+  ],
+  "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80",
+  "stock": 22
+ },
+ {
+  "id": "p013",
+  "name": "TrekMate Sandal",
+  "brand": "Bare Breeze",
+  "price": 1799,
+  "type": "Sandal",
+  "sweat": "High",
+  "category": "Runner",
+  "rating": 4.5,
+  "reviews": 204,
+  "badge": "new",
+  "tags": [
+   "Trail",
+   "Rugged",
+   "Water-Proof"
+  ],
+  "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+  "stock": 44
+ },
+ {
+  "id": "p014",
+  "name": "Sunset Slides",
+  "brand": "Bare Breeze",
+  "price": 799,
+  "type": "Sandal",
+  "sweat": "Medium",
+  "category": "Beach",
+  "rating": 4.2,
+  "reviews": 367,
+  "badge": null,
+  "tags": [
+   "Slide",
+   "Casual",
+   "Lightweight"
+  ],
+  "img": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+  "stock": 90
+ },
+ {
+  "id": "p015",
+  "name": "GladiaBreeze",
+  "brand": "Bare Breeze",
+  "price": 1899,
+  "type": "Sandal",
+  "sweat": "Low",
+  "category": "Casual",
+  "rating": 4.6,
+  "reviews": 112,
+  "badge": "new",
+  "tags": [
+   "Gladiator",
+   "Strappy",
+   "Fashion"
+  ],
+  "img": "https://images.unsplash.com/photo-1561861422-a549073e547a?w=800&q=80",
+  "stock": 28
+ },
+ {
+  "id": "p016",
+  "name": "CloudHome Slipper",
+  "brand": "Bare Breeze",
+  "price": 599,
+  "type": "Slipper",
+  "sweat": "Low",
+  "category": "Home",
+  "rating": 4.8,
+  "reviews": 892,
+  "badge": "hot",
+  "tags": [
+   "Ultra-Soft",
+   "Home",
+   "Memory Foam"
+  ],
+  "img": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80",
+  "stock": 120
+ },
+ {
+  "id": "p017",
+  "name": "FleeceFoot Warm",
+  "brand": "Bare Breeze",
+  "price": 799,
+  "type": "Slipper",
+  "sweat": "Low",
+  "category": "Home",
+  "rating": 4.7,
+  "reviews": 541,
+  "badge": "new",
+  "tags": [
+   "Fleece-Lined",
+   "Winter",
+   "Cozy"
+  ],
+  "img": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+  "stock": 75
+ },
+ {
+  "id": "p018",
+  "name": "QuickSlip Mule",
+  "brand": "Bare Breeze",
+  "price": 499,
+  "type": "Slipper",
+  "sweat": "Medium",
+  "category": "Home",
+  "rating": 4.3,
+  "reviews": 633,
+  "badge": "sale",
+  "tags": [
+   "Easy-On",
+   "Non-Slip",
+   "Washable"
+  ],
+  "img": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=80",
+  "stock": 200
+ },
+ {
+  "id": "p019",
+  "name": "Hotel Luxe Slipper",
+  "brand": "Bare Breeze",
+  "price": 1299,
+  "type": "Slipper",
+  "sweat": "Low",
+  "category": "Home",
+  "rating": 4.9,
+  "reviews": 189,
+  "badge": "new",
+  "tags": [
+   "Premium",
+   "Terry-Cloth",
+   "Gift"
+  ],
+  "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80",
+  "stock": 40
+ },
+ {
+  "id": "p020",
+  "name": "ActiveHouse Slipper",
+  "brand": "Bare Breeze",
+  "price": 699,
+  "type": "Slipper",
+  "sweat": "Medium",
+  "category": "Home",
+  "rating": 4.5,
+  "reviews": 298,
+  "badge": null,
+  "tags": [
+   "Anti-Microbial",
+   "Arch Support",
+   "Daily"
+  ],
+  "img": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80",
+  "stock": 95
+ },
+ {
+  "id": "p021",
+  "name": "Outdoor Step",
+  "brand": "Bare Breeze",
+  "price": 899,
+  "type": "Slipper",
+  "sweat": "Medium",
+  "category": "Casual",
+  "rating": 4.4,
+  "reviews": 176,
+  "badge": null,
+  "tags": [
+   "Outdoor-Ready",
+   "Durable",
+   "Light"
+  ],
+  "img": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+  "stock": 60
+ }
+]
